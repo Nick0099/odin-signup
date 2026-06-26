@@ -8,47 +8,30 @@
 </head>
 <body>
     <div class="card">
-        <section>
-        
-        <div class="logo"><img src="img/logo.png" alt=""></div>
-        <div class="page">
-            <p>
-                This is not a real online service!
-                Lorem ipsum dolor sit amet consectetur, 
-                adipisicing elit. Necessitatibus, 
-                commodi!Sign up now to get started.You know you want to.
-            </p>
-            <form>
-                <table>
-                    <tr>
-                        <td>First name:</td>
-                        <td>Last name:</td>
-                    </tr>
-                    <tr>
-                        <td><input type="text" placeholder="John" required></td>
-                        <td><input type="text" placeholder="Doe" required></td>
-                    </tr>
-                    <tr>
-                        <td>Email:</td>
-                        <td>Phone number:</td>
-                    </tr>
-                    <tr>
-                        <td><input type = "email" placeholder="abc@gmail.com" required></td>
-                        <td><input type="number" placeholder="98x-xxxxxxx" required></td>
-                    </tr>
-                    <tr>
-                        <td>Password</td>
-                        <td>Confirm Password</td>
-                    </tr>
-                    <tr>
-                        <td><input type="password" required></td>
-                        <td><input type="password" required></td>
-                    </tr>
-                </table>
-                <button type="submit">Create Account</button>
-            </form>
-        </div>
-        </section>
+    <div class="logo">
+        <p class="logo-text">ODIN</p>
     </div>
+    <div class="page">
+        <p>This is not a real service. Plase do not put your info in hopes that something may happen.</p>
+        <form>
+            <div class="form-row">
+                <input type="text" placeholder="First name" required>
+                <input type="text" placeholder="Last name" required>
+            </div>
+            <div class="form-row">
+                <input type="email" placeholder="Email" required>
+                <input type="tel" placeholder="Phone number" required>
+            </div>
+            <div class="form-row">
+                <input type="password" placeholder="Password" required minlength="8">
+                <input type="password" placeholder="Confirm password" required>
+            </div>
+            <div class="form-actions">
+                <button type="submit">Create account</button>
+                <p class="login-link">Already have an account? <a href="#">Log in</a></p>
+            </div>
+        </form>
+    </div>
+</div>
 </body>
 </html>
